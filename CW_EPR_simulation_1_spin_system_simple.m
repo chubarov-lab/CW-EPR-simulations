@@ -6,7 +6,7 @@ addpath('S:\path')
 [B_exp,S_exp,Params]=eprload('FileName.DTA');
 % Magnetic field correction (central line shift)
 % /10, G to mT conversion
-B_exp = (B_exp/10)+0.23;
+B_exp = (B_exp/10)+0;
 % Frequency and the field
 Exp.mwFreq = Params.MWFQ/1e9;
 Exp.Range = [min(B_exp) max(B_exp)];
