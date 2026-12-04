@@ -2,9 +2,11 @@
 MATLAB scripts for the simulation, visualization, and fitting of CW-EPR spectra using the EasySpin toolbox (https://www.easyspin.org/).
 The scripts are intended primarily for simulating nitroxide/nitroxyl radicals in the slow-motion regime using the CHILI module of EasySpin.
 
+garlic (isotropic limit, rate of rotational diffusion is very fast) https://easyspin.org/easyspin/documentation/userguide_garlic.html
+
 chili (slow-motion regime) https://easyspin.org/easyspin/documentation/userguide_chili.html
-garlic (isotropic limit) https://easyspin.org/easyspin/documentation/userguide_garlic.html
-pepper (solid-state limit) https://easyspin.org/easyspin/documentation/userguide_pepper.html
+
+pepper (solid-state limit, rotational motion is frozen, the sample is in the rigid limit) https://easyspin.org/easyspin/documentation/userguide_pepper.html
 
 **Features** 
 
