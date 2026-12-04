@@ -1,5 +1,6 @@
 # CW-EPR-simulations
-A MATLAB script for plotting and simulating CW EPR spectra.
+MATLAB scripts for the simulation, visualization, and fitting of CW-EPR spectra using the EasySpin toolbox ().
+The scripts are intended primarily for simulating nitroxide/nitroxyl radicals in the slow-motion regime using the CHILI module of EasySpin.
 
 **Features** 
 
