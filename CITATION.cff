@@ -6,6 +6,7 @@ authors:
     given-names: "Alexey"
 title: "CW-EPR-simulations"
 version: 1.0.0
+doi: https://doi.org/10.5281/zenodo.24937608
 date-released: 2026-11-19
 license: MIT
 url: "https://github.com/chubarov-lab/CW-EPR-simulations"
