@@ -21,19 +21,19 @@ https://easyspin.org/easyspin/documentation/userguide_pepper.html
 
 **Repository Contents**
 
-CW_EPR_simulation_1_spin_system.m 
+**CW_EPR_simulation_1_spin_system.m**
 
 Simulation method *CHILI*, Extended single-component simulation, parameter analysis, and spectral fitting. Includes estimates of central line shift and linewidth, parameter reporting, and data export.
 
-CW_EPR_simulation_1_spin_system_simple.m
+**CW_EPR_simulation_1_spin_system_simple.m**
 
 Simulation method *CHILI*, Simplified single-component simulation and fitting workflow.
 
-CW_EPR_simulation_2_spin_system.m
+**CW_EPR_simulation_2_spin_system.m**
 
 Simulation method *CHILI*, Two-component spin-system simulation and fitting with independently defined rotational correlation times and relative component weights.
 
-CW_EPR_solid_state_2_spin_system.m
+**CW_EPR_solid_state_2_spin_system.m**
 
 Simulation method *PEPPER*, Two-component solid-state simulation and fitting. Includes an anisotropic g-tensor with g-strain and a broad spectral component.
 
