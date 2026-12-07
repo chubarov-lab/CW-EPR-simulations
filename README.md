@@ -22,10 +22,13 @@ https://easyspin.org/easyspin/documentation/userguide_pepper.html
 **Repository Contents**
 CW_EPR_simulation_1_spin_system.m 
 Simulation method *CHILI*
+
 CW_EPR_simulation_1_spin_system_simple.m
 Simulation method *CHILI*
+
 CW_EPR_simulation_2_spin_system.m
 Simulation method *CHILI*
+
 CW_EPR_solid_state_2_spin_system.m
 Simulation method *PEPPER*
 
