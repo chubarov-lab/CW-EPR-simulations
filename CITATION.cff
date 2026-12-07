@@ -1,9 +1,11 @@
-cff-version: 1.2.0
-message: "If you use this code, please cite it as follows."
+cff-version: 1.0.0
+message: "If you use this code in your research, please cite it."
+title: "CW-EPR-simulations"
 authors:
   - family-names: "Chubarov"
     given-names: "Alexey"
 title: "CW-EPR-simulations"
 version: 1.0.0
 date-released: 2026-11-19
+license: MIT
 url: "https://github.com/chubarov-lab/CW-EPR-simulations"
