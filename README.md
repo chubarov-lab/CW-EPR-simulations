@@ -39,9 +39,29 @@ Simulation method *PEPPER*, Two-component solid-state simulation and fitting. In
 
 **Requirements** 
 
+The following software is required: MATLAB, EasySpin.
+
+The scripts also use standard MATLAB functions for data processing, plotting, and exporting results, including writematrix and exportgraphics.
+
 **Input Data** 
 
-**Usage** Download this repository.
+The scripts use experimental EPR spectra acquired with Bruker spectrometers.
+
+The experimental data are loaded using EasySpin.
+
+**Usage** 
+
+Install MATLAB and EasySpin. 
+
+Add the EasySpin installation directory to the MATLAB path. 
+
+Download this repository. 
+
+Put experimental data files into the same folder.
+
+Open the desired MATLAB script.
+
+Update the experimental data path and filename.
 
 **License**
 
