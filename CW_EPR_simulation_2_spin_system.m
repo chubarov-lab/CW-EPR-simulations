@@ -61,7 +61,6 @@ Sys2.lw = 0.1;
 % Relative weight of the second spectral component 
 % not directly the spin population!
 Sys2.weight = 0.01;
-Sys.weight = 1 - Sys2.weight;
 %% Variation of values for simulation
 SysVary = struct();
 SysVary.g=[0.0005 0.00051 0.00051];
