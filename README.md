@@ -6,19 +6,17 @@ The scripts are intended primarily for simulating nitroxide/nitroxyl radicals in
 
 **EasySpin Simulation Methods**
 
-garlic (isotropic limit, rate of rotational diffusion is very fast) 
+*garlic* (isotropic limit, rate of rotational diffusion is very fast) 
 
 https://easyspin.org/easyspin/documentation/userguide_garlic.html
 
-chili (slow-motion regime) 
+*chili* (slow-motion regime) 
 
 https://easyspin.org/easyspin/documentation/userguide_chili.html
 
-pepper (solid-state limit, rotational motion is frozen, the sample is in the rigid limit) 
+*pepper* (solid-state limit, rotational motion is frozen, the sample is in the rigid limit) 
 
 https://easyspin.org/easyspin/documentation/userguide_pepper.html
-
-
 
 **Features** 
 
